@@ -1,0 +1,6 @@
+dimension,segment,customers,lost,churn_pct,exit_share_pct
+Billing,Paperless,4171,1400,33.57,74.91
+Billing,Paper bills,2872,469,16.33,25.09
+Contract,Month-to-month,3875,1655,42.71,88.55
+Contract,One year,1473,166,11.27,8.88
+Contract,Two years,1695,48,2.83,2.57

@@ -1,0 +1,105 @@
+<!doctype html><html lang="en"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Martin Cho | Data Analyst &amp; BI Developer Portfolio</title>
+<meta name="description" content="Interactive work samples by Martin Cho, Toronto: retail profitability, customer retention and invoice reconciliation. SQL, Python and business intelligence.">
+<link rel="stylesheet" href="audit/view.css"><link rel="stylesheet" href="style.css">
+<script defer src="business/data.js"></script>
+<script defer src="audit/results.js"></script><script defer src="portfolio.js"></script><script defer src="audit/dashboard.js"></script></head>
+<body id="top">
+<div id="light" aria-hidden="true"></div>
+<div id="home">
+<a href="#about" class="skip">Skip to content</a>
+<header><div><h1><a href="#top">Martin Cho</a></h1>
+<h2>Data Analyst &amp; BI Developer</h2>
+<p>I use SQL and Python to check the numbers behind business decisions.</p>
+<nav aria-label="Portfolio sections"><a href="#about" aria-current="location">About</a><a href="#experience">Experience</a><a href="#projects">Projects</a><a href="#education">Education</a></nav>
+</div>
+<div class="socials">
+<a aria-label="GitHub" title="GitHub" href="https://github.com/zoveloper/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 .4A12 12 0 0 0 8.2 23.8c.6.1.8-.3.8-.6V21c-3.3.7-4-1.4-4-1.4-.6-1.4-1.4-1.8-1.4-1.8-1.1-.7.1-.7.1-.7 1.2.1 1.8 1.2 1.8 1.2 1.1 1.9 2.8 1.4 3.5 1 .1-.8.4-1.4.8-1.7-2.7-.3-5.5-1.3-5.5-5.9 0-1.3.5-2.4 1.3-3.3-.1-.3-.5-1.6.1-3.3 0 0 1-.3 3.4 1.2a11.6 11.6 0 0 1 6.1 0c2.3-1.5 3.3-1.2 3.3-1.2.7 1.7.3 3 .1 3.3.9.9 1.3 2 1.3 3.3 0 4.6-2.8 5.6-5.5 5.9.4.4.8 1.1.8 2.2v3.4c0 .3.2.7.8.6A12 12 0 0 0 12 .4Z"/></svg></a>
+<a aria-label="LinkedIn" title="LinkedIn" href="https://www.linkedin.com/in/martin-cho-212983a6/" target="_blank" rel="noopener"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M3.3 2h17.4A1.3 1.3 0 0 1 22 3.3v17.4a1.3 1.3 0 0 1-1.3 1.3H3.3A1.3 1.3 0 0 1 2 20.7V3.3A1.3 1.3 0 0 1 3.3 2ZM5 9.5V19h3V9.5Zm1.5-4.8a1.76 1.76 0 1 0 0 3.52 1.76 1.76 0 1 0 0-3.52ZM10 9.5V19h3v-4.8c0-2.9 3.4-3.1 3.4 0V19h3v-5.8c0-4.7-4.7-4.8-6.4-2.6V9.5Z" fill-rule="evenodd"/></svg></a>
+<a aria-label="One-page portfolio PDF" title="One-page portfolio PDF" href="Martin-Cho-Portfolio.pdf"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linejoin="round" aria-hidden="true"><path d="M5 2h9l5 5v15H5zM14 2v6h5M8 12h8M8 16h8"/></svg></a></div>
+</header>
+<main id="content">
+<section id="about" tabindex="-1">
+<h2>About</h2>
+<p>Hi, I’m Martin. I work in electrical design in Toronto and study <a href="#education">Software Engineering Technology</a> at McMaster University. I’m finishing my degree in 2027 and looking for my first role in data analytics or business intelligence.</p>
+<p>At <a href="#experience">G.L. Smith</a>, I spend a lot of time comparing equipment lists with drawings. Sometimes the counts match, but one item appears twice and another is missing. That’s where I got the idea for my <a href="#billing">invoice audit</a>.</p>
+<p>Outside work, I’ve been digging into <a href="#retail">Target’s earnings reports</a> and working out what a phone company could afford to spend to keep a customer. I built interactive versions of both <a href="#projects">projects</a>.</p>
+</section>
+<section id="experience"><h2>Experience</h2>
+<div class="stack">
+<div class="entry"><div class="date">Sep 2025 — Present</div><div><h3>Electrical Designer · G.L. Smith Planning &amp; Design</h3><p>I check equipment specifications against architectural drawings, prepare power and lighting plans, and document site conditions so the project team can follow up on discrepancies.</p><ul><li>Equipment schedules</li><li>Drawing review</li><li>Site reports</li></ul></div></div>
+<div class="entry"><div class="date">Apr — Aug 2025</div><div><h3>Electrical Designer · Mulvey &amp; Banani</h3><p>Surveyed commercial spaces in Toronto and updated electrical plans for tenant renovations. I worked with the design team to resolve differences between existing conditions and proposed layouts.</p><ul><li>Site surveys</li><li>Design coordination</li></ul></div></div>
+<div class="entry"><div class="date">2024 — 2025</div><div><h3>Electrical Designer · BBA</h3><p>Worked on electrical design for battery energy storage projects in Ontario, including Napanee, York and Goreway.</p><ul><li>Energy storage</li><li>Electrical design</li></ul></div></div>
+</div>
+<a class="more" href="Martin-Cho-Portfolio.pdf">View one-page portfolio <small>PDF</small></a>
+</section>
+<section id="projects"><h2>Projects</h2>
+<div class="stack">
+<a class="entry" href="#retail"><div class="thumb" id="mini-retail"></div><div><h3>Target’s quarterly earnings</h3><p>Target reported a 13.6% rise in quarterly operating income. Excluding one legal settlement, it fell 32.2%. Switch between reported and adjusted results to see the difference.</p><ul><li>SQL</li><li>Python</li><li>Financial analysis</li></ul></div></a>
+<a class="entry" href="#retention"><div class="thumb" id="mini-retention"></div><div><h3>Customer retention calculator</h3><p>I compared churn across contract types in a fictional telecom dataset. Change the cost of an offer to see how many cancellations it would need to prevent.</p><ul><li>SQLite</li><li>Segmentation</li><li>Break-even analysis</li></ul></div></a>
+<a class="entry" href="#billing"><div class="thumb" id="mini-billing"></div><div><h3>Monthly invoice audit</h3><p>A simulation with 1,105 invoices across 48 sites. Follow a duplicate bill back to its original, check the rate calculation or export the items that need a second look.</p><ul><li>Python</li><li>SQL</li><li>Data validation</li></ul></div></a>
+</div>
+<a class="more" href="README.md">Project notes</a>
+</section>
+<section id="education"><h2>Education</h2>
+<div class="stack">
+<div class="entry"><div class="date">Expected 2027</div><div><h3>McMaster University</h3><p>Bachelor of Technology in Software Engineering Technology</p></div></div>
+<div class="entry"><div class="date">Completed</div><div><h3>Centennial College</h3><p>Electrical Engineering Technology · Advanced Diploma</p><p>Electrical Engineering Technician · Diploma</p></div></div>
+</div>
+</section>
+<footer>Set in <a href="https://rsms.me/inter/">Inter</a>. Portfolio design inspired by <a href="https://brittanychiang.com/">Brittany Chiang</a>.</footer>
+</main></div>
+<article id="retail" hidden><div class="crumb"><a href="#projects">All projects</a><span>Target Corporation · Fiscal 2025</span></div><h1 tabindex="-1">What changed at Target?</h1><p class="lead">Target reported 13.6% growth in operating income in the first quarter of fiscal 2025. Its adjusted measure excludes a $593 million settlement gain. On that basis, operating income fell 32.2%.</p>
+<section class="board"><div class="row"><h3>Target · FY2025 vs. FY2024</h3><div class="filters"><label for="quarter">Period</label><select id="quarter"><option>Q1</option><option>Q2</option><option>Q3</option><option>Q4</option><option value="FY">Full year</option></select><div class="switch" id="basis" role="group" aria-label="Income basis"></div></div></div>
+<div id="profit" aria-live="polite"></div>
+<div class="split"><div><h4>Operating income change · USD millions</h4><div id="bridge"></div></div>
+<aside id="explain" aria-live="polite"></aside></div></section>
+<div class="split"><div><h3>My recommendation</h3><p>Show both figures in the quarterly review. Gross profit fell by $342 million in Q1, and the settlement made expenses look unusually low. For planning, I’d ask merchandising to separate markdowns from product mix before assuming the decline will continue.</p></div>
+<div><h3>How the calculation works</h3><p>I compared each quarter with the same quarter a year earlier. The three changes above must add up to the difference in operating income. For the full year, I divide total income by total sales to calculate margin.</p></div></div>
+<details><summary>How Target defines adjusted income</summary>
+<p>Target’s fiscal 2025 ended January 31, 2026. Amounts are rounded to millions of US dollars. Reported figures follow GAAP. Adjusted operating income is Target’s non-GAAP measure and excludes the settlement gain in Q1 and business transformation costs in Q3 and Q4. The figures explain the accounting change, not the underlying causes of sales movements.</p>
+<div class="links">Target earnings releases: <a href="https://corporate.target.com/getmedia/06df3254-1476-4b4d-a968-d4ad5a19939e/Target-Corporation-Reports-First-Quarter-Earnings.pdf">Q1</a> <a href="https://corporate.target.com/getmedia/437636a0-a422-40ef-9375-1a60aefe042d/Target-Corporation-Reports-Second-Quarter-Earnings.pdf">Q2</a> <a href="https://corporate.target.com/getmedia/b48cc190-0960-42d5-9fdf-2a38f465e91f/Target-Corporation-Reports-Third-Quarter-Earnings.pdf">Q3</a> <a href="https://corporate.target.com/getmedia/f08a045c-17f0-4a85-a504-b127a7a111ed/Target-Corporation-Reports-Fourth-Quarter-and-Full-Year-2025-Earnings.pdf">Q4 and FY</a></div></details>
+<div class="links"><a href="business/retail.csv" download>Quarterly inputs</a><a href="business/performance.csv" download>Calculated metrics</a><a href="business/metrics.sql" download>SQL queries</a><a href="business/build.py" download>Python pipeline</a></div>
+<div class="endlinks"><a href="#projects">All projects</a><a href="#retention">Next: customer retention</a></div></article>
+<article id="retention" hidden><div class="crumb"><a href="#projects">All projects</a><span>Telecom · Sample data</span></div><h1 tabindex="-1">The cost of keeping a customer</h1><p class="lead">Month-to-month subscribers made up 55% of the customer base and 88.6% of departures. I’d start with a controlled test in this segment before funding a wider campaign.</p>
+<section class="board"><div class="row"><h3>Customer departures</h3><div class="switch" id="cut" role="group" aria-label="Group customers"></div></div>
+<div id="customerKpis"></div>
+<div class="split"><div><h4>Churn rate by segment</h4><div id="segments"></div></div>
+<aside id="segmentNote" aria-live="polite"></aside></div></section>
+<div class="split"><div><h3>A 90-day test</h3><p>Suppose it costs $4 to contact one customer and a retained customer contributes $100 over 90 days. The campaign needs to prevent at least four departures per 100 contacts to break even.</p><p>I’d randomly assign eligible customers to outreach or usual service. After 90 days, I’d compare cancellation rates and subtract the cost of outreach from the extra contribution.</p></div>
+<div class="sim"><h3>Break-even calculator</h3><p class="muted">Illustrative assumptions · 1,000 contacts · CAD</p>
+<label>Cost per contact ($)<input type="number" id="cost" min="0" max="1000" value="4" step="0.5"></label>
+<label>Contribution per save ($)<input type="number" id="value" min="1" max="10000" value="100"></label>
+<label>Extra customers retained<input type="number" id="saved" min="0" max="1000" value="50"></label>
+<div id="roi" aria-live="polite"></div></div></div>
+<details><summary>Sample source and limitations</summary><p><a href="https://community.ibm.com/community/user/blogs/steven-macko/2019/07/11/telco-customer-churn-1113?hlmlt=VT">IBM’s fictional telecom sample</a> contains 7,043 customers. I used the <a href="https://anson3310.github.io/My-Project-Viewer/document/Analysis%20of%20Customer%20Churn%20in%20Telco%20Services.pdf#page=9">published counts by contract and paperless billing</a>. These are separate summaries of the same customers. They cannot be joined to identify individual customers or combined into twice the population. The differences are associations. No experiment has been run.</p></details>
+<div class="links"><a href="business/customers.csv" download>Segment counts</a><a href="business/retention.csv" download>Churn metrics</a><a href="business/metrics.sql" download>SQL queries</a></div><div class="endlinks"><a href="#projects">All projects</a><a href="#billing">Next: invoice audit</a></div></article>
+<article id="billing" hidden><div class="crumb"><a href="#projects">All projects</a><span>Operations · Simulated data</span></div><h1 tabindex="-1">When 48 bills cover only 46 sites</h1><p class="lead">In this simulation, there were 48 invoices for 48 meters. Matching each bill to a site revealed two repeat submissions and two missing statements.</p>
+<section class="board audit">
+<div class="row"><h3>Electricity bill review</h3><div class="filters">
+<label for="period">Month</label><select id="period"></select>
+<label for="area">Region</label><select id="area"><option value="">All regions</option></select></div></div>
+<div id="totals" aria-live="polite"></div><p id="breakdown"></p>
+<div id="queues" role="group" aria-label="Filter by exception"></div>
+<p class="muted">Select a site for evidence and a recommended action. Amounts in CAD.</p>
+<div class="auditgrid"><div class="scroll"><table aria-label="Billing exceptions"><thead><tr><th>Site</th><th>Flag</th><th>Billed</th><th>At risk</th></tr></thead><tbody id="issues"></tbody></table></div>
+<aside><div class="label">Review notes</div><div id="evidence" aria-live="polite"></div>
+<button class="dark" id="extract">Export filtered CSV</button></aside></div>
+</section>
+<div class="split"><div><h3>My recommendation for November</h3>
+<p>Hold the two later invoices for verification. Check the two positive price differences with the supplier. Together they account for $4,197.75 in possible overpayments. Start with West 03: its second bill alone is $1,895.40.</p>
+<p>Request the two missing statements and investigate a $145 undercharge separately. Send three usage spikes to facilities for a meter and operating-hours check.</p></div>
+<div><h3>How I tested the numbers</h3>
+<p>Python loads 1,105 simulated invoices. SQL pairs each active meter with each month, then matches the bills and ranks repeat submissions by date. The output reconciles to both the original invoice count and the submitted amount.</p>
+<p>The simulation uses invented rates and fictional locations. All flagged amounts require human review.</p>
+</div></div>
+<div class="links"><a href="audit/Billing-brief.pdf">Manager brief (PDF)</a><a href="audit/review.sql" download>SQL review rules</a><a href="audit/review.csv" download>Full ledger (CSV)</a><a href="audit/power-bi.md" download>BI model and DAX</a><a href="audit/test_review.py" download>Tests</a></div>
+<details><summary>Review rules, limitations and BI model</summary>
+<p>One meter per site and one bill per month. The first bill is the provisional original; later bills are possible duplicates. Actual suppliers can reissue or split bills, so a reviewer must check the documents first. A missing bill has no estimated value.</p>
+<p>For first bills, compare the submitted amount with kWh × unit rate + monthly fee. Flag a difference above $1 in either direction. Only positive differences count toward possible overpayments. These simplified contracts exclude tax and demand charges.</p>
+<p>Next, flag consumption at least 25% above the same month last year. The comparison requires a positive baseline. The 2025 data supplies the baseline for 2026. Each row gets one primary flag, so a price discrepancy can mask a usage issue. The check does not adjust for weather, hours or changes in floor area.</p>
+<pre><code>FROM sites s CROSS JOIN periods p
+LEFT JOIN ranked b ON b.meter=s.meter AND b.period=p.period</code></pre>
+<p>The cross join creates every expected meter-month before matching the invoices. This keeps missing bills visible. The download includes a Power BI model guide, DAX measures and expected results to check after import.</p></details>
+<div class="endlinks"><a href="#projects">All projects</a><a href="#retail">Next: retail profitability</a></div></article></body></html>
